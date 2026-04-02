@@ -1,0 +1,143 @@
+.container-app{
+     width: 550px;
+     position: absolute;
+     top:50%;
+     left:50%;
+     transform: translate(-50%,-50%);
+}
+
+.container-app .button-box{
+    text-align: center;
+    display: none;
+}
+
+.container-app .quiz-box{
+    display: none;
+}
+
+#header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #2C2966;
+}
+
+
+#header .title{
+    color: #fff;
+}
+
+#header .time{
+    background-color: #fff;
+    padding: 5px;
+    border-radius: 3px;
+    display: flex;
+    align-items: center;
+    gap:3px;
+}
+
+#header .time .time-text{
+    font-size: 16px;
+    font-weight: bold;
+    color:#2C2966;
+    min-width: 80px;
+}
+
+#header .time .time-second{
+    background-color: #2C2966;
+    color:#fff;
+    border-radius: 3px;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.question-text{
+    color:#2C2966;
+    margin-bottom: 20px;
+}
+
+.option-list .option{
+    border: 1px solid #2C2966;
+    border-radius: 3px;
+    padding: 5px 10px;
+    margin-bottom: 5px;
+    cursor: pointer;
+}
+
+.option-list .option:hover{
+    background-color:#FFDD45 ;
+}
+
+.card-footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-footer .question-counter{
+    background-color: #2C2966;
+    padding: 5px;
+    border-radius: 4px;
+    color:#fff;
+    font-weight: 500;
+}
+
+.score-box{
+    display: none;
+}
+
+.score-box .card {
+    text-align: center;
+
+}
+
+.score-box .card i{
+    font-size: 60px;
+    color:#FFDD45;
+}
+
+.score-box .card .score-text{
+    margin-bottom: 10px;
+}
+
+.active{
+    display: block  !important;
+}
+
+.correct{
+    background-color:#008000 ;
+    color:#fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.incorrect{
+    background-color:#9c1a15 ;
+    color:#fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.disabled{
+    pointer-events: none;
+}
+
+.btn-next{
+    opacity: 0;
+    transform: scale(0.8);
+    transition: all 0.3s ease;
+}
+
+.btn-next.show{
+    opacity: 1;
+    transform: scale(1);
+}
+
+.time-up{
+    background-color: #FFDD45 !important;
+}

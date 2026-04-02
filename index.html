@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Uygulaması</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" integrity="sha512-2bBQCjcnw658Lho4nlXJcc6WkV/UxpE/sAokbXPxQNGqmNdQrWqtw26Ns9kFF/yG792pKR1Sx8/Y1Lf1XN4GKA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.13.1/font/bootstrap-icons.min.css" integrity="sha512-t7Few9xlddEmgd3oKZQahkNI4dS6l80+eGEzFQiqtyVYdvcSG2D3Iub77R20BdotfRPA9caaRkg1tyaJiPmO0g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+   <div class="container-app">
+
+    <div class="button-box active">
+      <button class="btn btn-primary btn-lg btn-start">Quiz Başlat</button>
+    </div>
+
+    <div class="quiz-box">
+        <div class="card">
+
+            <div id="header" class="card-header">
+                <h4 class="title">Quiz Uygulaması</h4>
+                <div class="time">
+                    <div class="time-text">Kalan Süre</div>
+                    <div class="time-second">10</div>
+                </div>
+            </div>
+
+            <div id="body">
+
+            </div>
+
+            <div class="card-footer">
+                <div class="question-counter"></div>
+                <button class="btn-next btn btn-secondary">
+                    <i class="bi bi-arrow-right"></i>
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="score-box">
+        <div class="card card-body">
+            <i class="bi bi-trophy-fill"></i>
+            <div class="score-text"></div>
+             <button class="btn btn-primary btn-sm btn-replay">Tekrar Çöz</button>
+        </div>
+    </div>
+
+</div>
+
+    <script src="js/soru.js"></script>
+    <script src="js/quiz.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
